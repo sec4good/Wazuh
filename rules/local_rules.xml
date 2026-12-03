@@ -57,7 +57,7 @@
  
 
   <!-- This rule detects when PsExec is launched remotely to perform lateral movement within the domain. The rule uses Sysmon events collected from the domain controller. -->
-  <!-- Notes: Check what is the correct parrent. It might be more general <if_sid>61600</if_sid>-->
+  <!-- Notes: Check what is the correct parent. It might be more general <if_sid>61600</if_sid>-->
   <rule id="110009" level="12">
     <if_sid>61646</if_sid>
     <field name="win.system.eventID">^18$</field>

@@ -11,3 +11,5 @@ sslmanager.key
 lists/
 rootcheck/
 shared/
+
+.vscode/
